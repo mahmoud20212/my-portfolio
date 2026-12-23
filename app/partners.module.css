@@ -1,0 +1,87 @@
+﻿.strip {
+  --rule:color-mix(in srgb,var(--hero-text) 12%,transparent);
+  position:relative;
+  scroll-margin-top:clamp(72px,10vh,96px);
+  background:var(--hero-bg);
+  color:var(--hero-text);
+  border-top:1px solid var(--rule);
+  padding:0 0 clamp(48px,7vw,108px);
+}
+.strip h2 {text-wrap:balance;overflow-wrap:anywhere}
+@media(min-width:851px) {
+  .strip :global(.work-heading) :global(.site-container) {
+    grid-template-columns:fit-content(64%) 1fr;
+  }
+  .strip:global(#clients) :global(.work-heading) :global(.site-container) {
+    display:flex;
+    flex-wrap:wrap;
+  }
+  .strip:global(#clients) p {
+    flex:1 1 16rem;
+  }
+}
+@media(max-width:850px) {
+  .strip:global(#clients) h2 {grid-column:1 / -1}
+}
+.strip ul {
+  display:grid;
+  padding:0;
+  margin:0;
+  list-style:none;
+  border-block-start:1px solid var(--rule);
+  border-inline-start:1px solid var(--rule);
+}
+.platforms {grid-template-columns:repeat(5,minmax(0,1fr))}
+.platforms svg,.mark :is(img,svg) {
+  width:100%;
+  height:clamp(60px,5.6vw,80px);
+  object-fit:contain;
+  color:var(--hero-text);
+}
+.platforms .fiverr,.mark .paws {max-width:164px}
+.platforms span {font-weight:600;font-size:clamp(15px,1.35vw,19px)}
+.strip li {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:16px;
+  padding:clamp(24px,3vw,48px) 10px;
+  border-block-end:1px solid var(--rule);
+  border-inline-end:1px solid var(--rule);
+  text-align:center;
+  text-wrap:balance;
+  font-size:clamp(14px,1.2vw,18px);
+  line-height:1.45;
+}
+.clients {grid-template-columns:repeat(5,minmax(0,1fr))}
+.clients li {padding:0}
+.client {
+  position:relative;
+  display:grid;
+  place-items:center;
+  width:100%;
+  min-height:clamp(118px,12vw,166px);
+}
+.mark {
+  position:relative;
+  display:grid;
+  place-items:center;
+  width:84%;
+  height:90px;
+  overflow:hidden;
+}
+:global(#home:has(.theme-toggle[aria-pressed=false])) .paws {
+  content:url("/partners/8paws-light.svg");
+}
+.srOnly {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:760px) {
+  .clients {grid-template-columns:repeat(6,minmax(0,1fr))}
+  .clients li {grid-column:span 2}
+  .clients li:nth-last-child(-n+2) {grid-column:span 3}
+}
+@media(max-width:680px) {
+  .platforms {grid-template-columns:repeat(6,minmax(0,1fr))}
+  .platforms li {grid-column:span 2}
+  .platforms li:nth-last-child(-n+2) {grid-column:span 3}
+  .strip li {overflow-wrap:anywhere}
+}

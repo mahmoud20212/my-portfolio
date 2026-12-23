@@ -1,0 +1,128 @@
+.page {
+  --line:color-mix(in srgb,var(--hero-text) 17%,transparent);
+  --space:clamp(36px,6vw,88px);
+  position:relative;
+  color:var(--hero-text);
+  background:color-mix(in srgb,var(--hero-bg) 94%,transparent);
+  font-size:clamp(16px,1.4vw,21px);
+  letter-spacing:-.02em;
+}
+.intro,.row {
+  display:grid;
+  grid-template-columns:1.35fr 1fr;
+  gap:var(--space);
+  padding-block:var(--space);
+}
+.intro {align-items:center}
+.intro img {width:100%;height:auto}
+.page p,.page dd {color:var(--hero-muted);max-width:52ch}
+.intro h1 {font-size:clamp(34px,5vw,76px);line-height:1.05;margin:.24em 0 .36em;white-space:nowrap}
+.intro h1:lang(ar) {font-size:clamp(38px,5.6vw,86px);line-height:1.2}
+.role {font-size:clamp(14px,1.2vw,18px)}
+.intro blockquote {
+  margin:.65em 0 1.2em;
+  font-size:clamp(23px,2.2vw,34px);
+  line-height:1.25;
+  letter-spacing:-.04em;
+  text-wrap:balance;
+}
+.link {display:inline-block;background:var(--hero-text);color:var(--hero-bg);padding:.8em 1.4em;border-radius:40px;font-size:16px}
+.link:hover {color:var(--hero-bg);transform:translateY(-2px)}
+.actions {display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap;font-size:16px}
+.actions a:last-child,.page dt a {text-decoration:underline;text-underline-offset:5px}
+.actions a:last-child {padding-block:10px}
+.timeline {list-style:none;padding:0;margin:0}
+.timeline li {position:relative;padding:0 0 2em;padding-inline-start:1.5em;border-inline-start:1px solid var(--line)}
+.timeline li:last-child {padding-bottom:0;border-color:transparent}
+.timeline li::before {
+  content:"";position:absolute;top:.48em;inset-inline-start:-5px;
+  width:9px;height:9px;border-radius:50%;background:var(--hero-text);
+}
+.timeline small {color:var(--hero-muted);font-variant-numeric:tabular-nums}
+.timeline h3 {font-size:1.25em;line-height:1.25;letter-spacing:-.03em;margin:.35em 0 .55em}
+.timeline p + p {margin-top:.6em}
+.job {display:flex;align-items:center;gap:14px;margin:12px 0 16px}
+.job svg {width:clamp(40px,4vw,48px);height:44px;flex:none}
+.job h3 {margin:0 0 4px}
+.education {scroll-margin-top:80px;row-gap:clamp(28px,4vw,52px)}
+.provider {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-block:16px;
+}
+.logo {
+  width:64px;
+  height:auto;
+  flex:none;
+  object-fit:contain;
+}
+.provider {flex-wrap:wrap}
+.provider img {flex:none}
+.provider p {flex:1 1 200px}
+.provider .logo {border-radius:50%;background:white}
+.certificates > div {position:relative;padding-inline-start:clamp(78px,7vw,96px);min-height:72px}
+.certificates .logo {position:absolute;inset-inline-start:0;border-radius:8px}
+.certificates > div + div {padding-bottom:12px}
+@media(max-width:520px) {
+  .provider {flex-wrap:wrap}
+  .provider p {flex-basis:100%}
+}
+.row {grid-template-columns:1fr 1.35fr;border-top:1px solid var(--line);padding-inline:0}
+.row h2 {font-size:clamp(36px,4.3vw,68px);font-weight:600;align-self:start;transform-origin:left center}
+.examples p + p {margin-top:1.2em}
+.examples a {color:var(--hero-text);text-decoration:underline;text-underline-offset:.2em}
+.page dl,.page dd {margin:0}
+.page dt {font-size:1.2em;font-weight:650;margin-bottom:.25em}
+.page dl div + div {border-top:1px solid var(--line);margin-top:1em;padding-top:1em}
+.skills details {border-bottom:1px solid var(--line)}
+.skills summary {
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  cursor:pointer;font-weight:650;font-size:1.15em;padding:16px 0;list-style:none;
+}
+.skills summary::-webkit-details-marker {display:none}
+.skills summary::after {content:"+";font-size:1.25em;font-weight:400}
+.skills details[open] summary::after {content:"−"}
+.skills dl {padding-bottom:18px;font-size:clamp(15px,1.15vw,18px)}
+.skills {scroll-margin-top:96px}
+.skills dl div {display:grid;grid-template-columns:2fr 3fr;align-items:center;gap:4px 16px}
+.skills dl div + div {margin-top:9px;padding-top:9px}
+.skills dt {display:flex;align-items:center;gap:12px;font-size:inherit;margin:0}
+.skills dt span {display:flex;flex:none}
+.skills dt :is(svg,img) {width:30px;height:30px;object-fit:contain}
+.skills dt img[src$="/php.svg"] {
+  background:#a8addb;
+  border-radius:50%;
+  padding:0 3px;
+  height:20px;
+  margin-block:5px;
+}
+.skills dt img:is([src$="/django.svg"],[src$="/nextjs.svg"],[src$="/wordpress.svg"],[src$="/capcut.ico"]) {
+  background:#fff;
+  padding:2px;
+  border-radius:6px;
+}
+@media(max-width:520px), (min-width:761px) and (max-width:980px) {
+  .skills dl div {grid-template-columns:1fr}
+  .skills dd {padding-inline-start:42px}
+}
+@media(max-width:760px) {
+  .intro,.row {grid-template-columns:1fr;gap:28px}
+  .intro h1 {font-size:min(11vw,74px)}
+  .intro h1:lang(ar) {font-size:min(12.3vw,83px)}
+  .intro img {max-width:460px;justify-self:center}
+}
+@media(prefers-reduced-motion:no-preference) {
+  @supports (timeline-scope: --heading) {
+    .row {timeline-scope: --heading}
+    .row > h2 {view-timeline-name: --heading}
+    .row > :not(h2) {transform-origin:left top}
+    .row > :not(h2):dir(rtl) {transform-origin:right top}
+    .row > * {
+      animation:tuck auto ease-in-out both;
+      animation-timeline: --heading;
+      animation-range:entry 0% cover 45%;
+    }
+    @keyframes tuck {to {transform:scale(.94)}}
+  }
+}

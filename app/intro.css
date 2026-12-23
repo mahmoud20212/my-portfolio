@@ -1,0 +1,36 @@
+.brand-intro{position:fixed;top:0;right:0;bottom:0;left:0;z-index:99999;display:grid;place-items:center;touch-action:none}
+.brand-intro:before{content:"";position:absolute;top:0;right:0;bottom:0;left:0;z-index:-1;background:#fafafa;box-shadow:0 12px 48px #0001}
+.brand-intro.is-leaving:before{animation:intro-lift 1161ms cubic-bezier(.76,0,.18,1) 174ms both}
+.brand-intro.is-leaving>div:first-child>svg{opacity:0;transition:opacity 273ms ease}
+.brand-intro.is-leaving [mask]{visibility:hidden}
+.brand-intro>.flying-logo{position:absolute;transform-origin:center;max-width:none}
+.brand-intro>div:first-child>svg{width:min(82vw,560px);height:auto;animation:intro-center 1071ms cubic-bezier(.65,0,.2,1) 774ms both}
+.brand-intro mask path,.brand-intro .letter{stroke-dasharray:1;animation:intro-write 848ms ease-in-out both}
+.brand-intro #intro-o path{animation-delay:491ms}
+.brand-intro .divider{transform-origin:center;animation:intro-line 506ms ease-out 1176ms both}
+.brand-intro .letter{stroke:#111;stroke-width:6;animation:intro-write 625ms ease-out both,intro-ink 372ms ease-out both;animation-delay:calc(1309ms + var(--order) * 62ms),calc(1607ms + var(--order) * 62ms)}
+.brand-intro .role{animation:intro-role 744ms ease-out 1875ms both}
+.brand-intro>div:first-child{display:contents}
+.brand-intro>.flying-logo>svg{display:block;width:100%;height:100%}
+html:not([data-intro]) .brand-intro{display:none}
+html[data-intro] {overflow:hidden}
+html[data-intro=dark] .brand-intro:before{background:#050505}
+html[data-intro=dark] .brand-intro svg{filter:invert(1)}
+@media(prefers-reduced-motion:reduce){
+  .brand-intro{display:none}
+  html[data-intro]{overflow:visible}
+}
+@keyframes intro-write{0%{stroke-dashoffset:1}
+to{stroke-dashoffset:0}
+}
+@keyframes intro-ink{0%{fill-opacity:0}
+to{fill-opacity:1;stroke-opacity:0}
+}
+@keyframes intro-line{0%{transform:scaleY(0)}
+}
+@keyframes intro-center{0%{transform:translate(33.5%)}
+}
+@keyframes intro-role{0%{opacity:0;transform:translateY(48px)}
+}
+@keyframes intro-lift{to{transform:translateY(-110%)}
+}

@@ -1,0 +1,78 @@
+﻿.page {
+  position:relative;
+  color:var(--hero-text);
+  background:var(--hero-bg);
+  padding-block:clamp(80px,11svh,120px);
+  --line:color-mix(in srgb,currentColor 22%,transparent);
+}
+.page::before {
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background:radial-gradient(circle,currentColor 1px,transparent 1.2px) center/22px 22px;
+  opacity:.13;
+}
+.page > div {
+  position:relative;
+  display:grid;
+  grid-template-columns:1fr minmax(0,1.25fr);
+  gap:clamp(36px,5vw,76px);
+  align-items:center;
+  min-height:calc(100svh - 220px);
+}
+.page h1 {text-align:start}
+.page h1 {font-size:clamp(44px,5.4vw,78px);line-height:1.12;letter-spacing:-.05em}
+.page h2 {font-size:clamp(18px,1.5vw,22px);line-height:1.45;margin:16px 0 26px;color:var(--hero-muted)}
+.form {display:grid;min-width:0;gap:24px}
+.services {min-width:0;margin:0;padding:0;border:0}
+.services legend {font-size:20px;font-weight:650;padding:0;margin-bottom:14px}
+.services div {display:flex;flex-wrap:wrap;gap:9px}
+.services button {
+  display:inline-flex;align-items:center;gap:8px;
+  padding:9px 15px;border:1px solid var(--line);border-radius:30px;
+  color:var(--hero-text);background:var(--hero-bg);font-size:14px;
+}
+.services button:hover {border-color:currentColor}
+.services button[aria-pressed=true] {color:var(--hero-bg);background:var(--hero-text)}
+.row {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.field {display:grid;gap:8px;min-width:0}
+.field label {font-size:16px;font-weight:650}
+.field :is(input,textarea) {
+  width:100%;min-width:0;resize:vertical;
+  border:1px solid var(--line);border-radius:8px;
+  background:color-mix(in srgb,var(--hero-text) 4%,var(--hero-bg));
+  padding:13px 16px;color:inherit;font:inherit;font-size:16px;font-weight:450;
+}
+.field :is(input,textarea)::placeholder {color:color-mix(in srgb,currentColor 62%,transparent);opacity:1}
+.field :focus {border-color:currentColor;outline:1px solid currentColor;outline-offset:-1px;background:var(--hero-bg)}
+@media(prefers-reduced-motion:no-preference) {
+  .field :is(input,textarea),.services button {transition:background-color .2s,color .2s,border-color .2s}
+  .submit span {transition:transform .2s ease}
+  .submit:hover:not(:disabled) span {transform:translate(3px,-3px)}
+  .submit:dir(rtl):hover:not(:disabled) span {transform:translate(-3px,-3px)}
+}
+.page:dir(rtl) input[type=email]:placeholder-shown {text-align:right}
+.submit {
+  display:flex;align-items:center;justify-self:start;gap:18px;
+  color:var(--hero-bg);background:var(--hero-text);
+  padding:12px 24px;border:0;border-radius:999px;font-size:16px;font-weight:650;
+}
+.submit span {font-size:1.25em;line-height:1}
+.submit:disabled {opacity:.6;cursor:wait}
+.directLinks {display:grid;justify-items:start;gap:10px;font-size:17px}
+.directLinks a {display:flex;align-items:center;gap:8px}
+.directLinks a:hover {text-decoration:underline;text-underline-offset:5px}
+.directLinks a:dir(rtl) svg:last-child {transform:scaleX(-1)}
+.success,.error {padding:12px;border:1px solid var(--line);overflow-wrap:anywhere}
+.error {border-inline-start:3px solid #dc4545}
+@media(max-width:900px) {
+  .page {padding-block:clamp(48px,8svh,76px)}
+  .page > div {grid-template-columns:minmax(0,1fr);max-width:680px;gap:32px}
+  .directLinks {display:flex;flex-wrap:wrap;gap:12px 24px}
+}
+@media(max-width:620px) {
+  .row {grid-template-columns:1fr}
+  .page::before {opacity:.08}
+  .directLinks {font-size:14px}
+}

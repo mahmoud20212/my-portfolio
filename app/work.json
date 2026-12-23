@@ -1,0 +1,876 @@
+[
+  {
+    "id": "arabic-voice-agent",
+    "name": [
+      "Arabic AI Voice Agent",
+      "مساعد صوتي عربي بالذكاء الاصطناعي"
+    ],
+    "description": [
+      "An Arabic-speaking AI voice assistant for dental appointment booking, connecting natural voice conversations with automated workflows using Vapi and n8n.",
+      "مساعد صوتي عربي بالذكاء الاصطناعي لحجز مواعيد عيادة الأسنان، يربط المحادثات الصوتية الطبيعية بسير عمل آلي باستخدام Vapi وn8n."
+    ],
+    "link": "https://youtu.be/R9jRuKWhPWs",
+    "type": "automation",
+    "featuredCaption": "An Arabic voice agent that books dental appointments over the phone.",
+    "technologies": [
+      "Vapi",
+      "n8n"
+    ],
+    "completedOn": null,
+    "images": [
+      {
+        "src": "/work/arabic-voice-agent/cover.webp",
+        "width": 1440,
+        "height": 810
+      }
+    ]
+  },
+  {
+    "id": "qubit",
+    "type": "web",
+    "name": [
+      "Qubit Workspace",
+      "Qubit Workspace"
+    ],
+    "description": [
+      "A comprehensive web-based platform developed for Qubit Coding Center to digitalize administrative and academic operations and streamline the management of students, training groups, and educational levels.\n\nThe system features a centralized dashboard that enables administrators to monitor key statistics, manage student records, organize weekly schedules, track attendance and absences, and oversee student progression across educational levels. It offers a modern, responsive interface designed to reflect the center’s brand identity while ensuring an intuitive user experience across devices.",
+      "نظام لإدارة الجداول والحضور ومتابعة تقدم الطلاب في مركز كيوبت."
+    ],
+    "featuredCaption": "A workspace for Qubit Coding Center to manage classes, track attendance and follow student progress.",
+    "link": "/work/qubit/cover.webp",
+    "technologies": [
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Mongoose",
+      "Handlebars.js",
+      "Luxon"
+    ],
+    "completedOn": "2022-01-05",
+    "images": [
+      {
+        "src": "/work/qubit/cover.webp",
+        "width": 1672,
+        "height": 941
+      },
+      {
+        "src": "/work/qubit/desktop-1.webp",
+        "width": 1344,
+        "height": 604
+      },
+      {
+        "src": "/work/qubit/desktop-2.webp",
+        "width": 1349,
+        "height": 602
+      },
+      {
+        "src": "/work/qubit/desktop-3.webp",
+        "width": 1346,
+        "height": 599
+      },
+      {
+        "src": "/work/qubit/desktop-4.webp",
+        "width": 1344,
+        "height": 602
+      },
+      {
+        "src": "/work/qubit/desktop-5.webp",
+        "width": 1345,
+        "height": 597
+      },
+      {
+        "src": "/work/qubit/desktop-6.webp",
+        "width": 1340,
+        "height": 600
+      },
+      {
+        "src": "/work/qubit/desktop-7.webp",
+        "width": 1341,
+        "height": 601
+      },
+      {
+        "src": "/work/qubit/desktop-8.webp",
+        "width": 1342,
+        "height": 601
+      },
+      {
+        "src": "/work/qubit/desktop-10.webp",
+        "width": 1348,
+        "height": 601
+      },
+      {
+        "src": "/work/qubit/desktop-11.webp",
+        "width": 1350,
+        "height": 597
+      },
+      {
+        "src": "/work/qubit/desktop-12.webp",
+        "width": 1340,
+        "height": 599
+      },
+      {
+        "src": "/work/qubit/desktop-13.webp",
+        "width": 1343,
+        "height": 596
+      }
+    ]
+  },
+  {
+    "id": "athar",
+    "name": [
+      "Athar",
+      "أثر"
+    ],
+    "description": [
+      "A bilingual website for an architecture and interior design studio, featuring an elegant project showcase and a dashboard to manage projects, content, and email campaigns.",
+      "موقع ثنائي اللغة لاستوديو عمارة وتصميم داخلي، يعرض المشاريع بأسلوب أنيق مع لوحة لإدارة الأعمال والمحتوى والحملات البريدية."
+    ],
+    "link": "https://athar.alwaysdata.net/",
+    "type": "web",
+    "featuredCaption": "A bilingual architecture portfolio with a dashboard for projects and newsletters.",
+    "technologies": [
+      "Laravel",
+      "PHP"
+    ],
+    "completedOn": null,
+    "images": [
+      {
+        "src": "/work/ather/cover.webp",
+        "width": 1672,
+        "height": 941
+      }
+    ]
+  },
+  {
+    "id": "smart-store-assistant",
+    "name": [
+      "Smart Store Assistant",
+      "مساعد المتجر الذكي"
+    ],
+    "description": [
+      "An AI-powered Telegram assistant built with n8n that answers customer inquiries, explains services, and records confirmed orders automatically, with customer confirmations and admin notifications.",
+      "مساعد ذكي عبر تيليجرام مبني باستخدام n8n، يجيب عن استفسارات العملاء ويوضح الخدمات ويسجّل الطلبات المؤكدة تلقائيًا، مع إرسال تأكيد للعميل وإشعار للإدارة."
+    ],
+    "link": "https://youtu.be/Wj9wEI46_s0",
+    "type": "automation",
+    "featuredCaption": "A Telegram assistant that answers product questions and records confirmed orders.",
+    "technologies": [
+      "n8n",
+      "Telegram"
+    ],
+    "completedOn": null,
+    "images": [
+      {
+        "src": "/work/smart-store-assistant/cover.webp",
+        "width": 941,
+        "height": 1672
+      }
+    ]
+  },
+  {
+    "id": "hebashop",
+    "name": [
+      "Heba Shop",
+      "Heba Shop"
+    ],
+    "description": [
+      "A multilingual online store for modern LED mirrors and home decor, featuring easy product browsing, a shopping cart, and a dashboard to manage products and orders.",
+      "متجر إلكتروني متعدد اللغات للمرايا الحديثة بإضاءة LED ومنتجات الديكور، مع تصفح سهل للمنتجات وسلة تسوق ولوحة لإدارة المنتجات والطلبات."
+    ],
+    "link": "https://www.hebashop.eu/en/",
+    "type": "web",
+    "technologies": [],
+    "completedOn": null,
+    "images": [
+      {
+        "src": "/work/hebashop/cover.webp",
+        "width": 1672,
+        "height": 941
+      }
+    ]
+  },
+  {
+    "id": "maps-rating",
+    "name": [
+      "Maps Rating",
+      "Maps Rating"
+    ],
+    "description": [
+      "A place discovery and review platform with map-based locations, category search, detailed ratings, and bookmarks for saving favorite places.",
+      "منصة لاكتشاف الأماكن وتقييمها، مع خرائط وبحث حسب التصنيف وتقييمات تفصيلية وحفظ الأماكن المفضّلة."
+    ],
+    "link": "",
+    "type": "web"
+  },
+  {
+    "id": "hsoubgram",
+    "name": [
+      "Hsoubgram",
+      "Hsoubgram"
+    ],
+    "description": [
+      "A social platform for sharing photos, following people, and connecting through likes and comments, with personal profiles and image filters.",
+      "منصة اجتماعية لمشاركة الصور ومتابعة المستخدمين والتفاعل بالإعجابات والتعليقات، مع ملفات شخصية وفلاتر للصور."
+    ],
+    "link": "",
+    "type": "web"
+  },
+  {
+    "id": "CMS",
+    "name": [
+      "Content Management System",
+      "نظام إدارة المحتوى"
+    ],
+    "description": [
+      "An Arabic content platform with an admin dashboard for managing articles, categories, pages, users, and permissions, alongside reader comments and replies.",
+      "منصة محتوى عربية مع لوحة لإدارة المقالات والتصنيفات والصفحات والمستخدمين والصلاحيات، إلى جانب تعليقات القرّاء والردود."
+    ],
+    "link": "",
+    "type": "web"
+  },
+  {
+    "id": "akhbari",
+    "name": [
+      "Akhbari | أخباري",
+      "أخباري | Akhbari"
+    ],
+    "description": [
+      "An Arabic news website featuring categorized articles, a featured news slider, and a clean layout for exploring technology, sports, business, and lifestyle stories.",
+      "موقع إخباري عربي يضم مقالات مصنّفة وسلايدر للأخبار المختارة، بتصميم منظّم لاستكشاف أخبار التكنولوجيا والرياضة والاقتصاد والحياة."
+    ],
+    "link": "https://akhbari.infinityfree.io/",
+    "type": "web"
+  },
+  {
+    "id": "8paws",
+    "name": [
+      "8Paws",
+      "8Paws"
+    ],
+    "description": [
+      "8Paws is a digital platform designed to help cat owners find suitable mating partners for their cats. The project addresses the challenges of scattered listings, limited access to relevant information, and difficulty comparing available options. To tackle these challenges, I designed a centralized user experience with breed and location-based filters, along with clear, structured cat profiles. The design aims to reduce search time and effort, support confident decision-making, and create a smoother, more efficient matchmaking experience.",
+      "???? ????? ?? ????? ??? ??????? ???????."
+    ],
+    "link": "/work/8paws/cover.webp",
+    "type": "web",
+    "technologies": [],
+    "completedOn": null,
+    "images": [
+      {
+        "src": "/work/8paws/cover.webp",
+        "width": 1536,
+        "height": 1024
+      },
+      {
+        "src": "/work/8paws/desktop-1.webp",
+        "width": 1920,
+        "height": 3652
+      },
+      {
+        "src": "/work/8paws/desktop-2.webp",
+        "width": 1920,
+        "height": 2562
+      },
+      {
+        "src": "/work/8paws/desktop-3.webp",
+        "width": 1920,
+        "height": 3138
+      },
+      {
+        "src": "/work/8paws/desktop-4.webp",
+        "width": 1920,
+        "height": 1730
+      },
+      {
+        "src": "/work/8paws/desktop-5.webp",
+        "width": 1920,
+        "height": 2100
+      }
+    ]
+  },
+  {
+    "id": "educa",
+    "name": [
+      "Educa",
+      "Educa"
+    ],
+    "description": [
+      "Educa is a comprehensive e-learning platform designed to address fragmented educational content and the challenges of managing and tracking online courses by bringing students and instructors together in a unified, interactive learning environment.\n\nThe platform simplifies the user journey, from discovering, filtering, and saving courses to resuming lessons exactly where students left off. A dedicated dashboard enables instructors to create courses, manage multimedia content, and organize modules through drag-and-drop functionality, complemented by real-time course discussions.\n\nThis approach makes educational content more accessible, streamlines course management, and encourages communication between students and instructors through a modern, responsive interface that delivers a consistent experience across devices.",
+      "???? ??????? ?????????? ???? ?????? ?????????."
+    ],
+    "link": "/work/educa/cover.webp",
+    "type": "web",
+    "technologies": [
+      "Python",
+      "Django",
+      "Django REST Framework",
+      "WebSockets",
+      "Django Channels",
+      "Daphne"
+    ],
+    "completedOn": null,
+    "images": [
+      {
+        "src": "/work/educa/cover.webp",
+        "width": 1672,
+        "height": 941
+      },
+      {
+        "src": "/work/educa/desktop-1.webp",
+        "width": 1347,
+        "height": 603
+      },
+      {
+        "src": "/work/educa/desktop-2.webp",
+        "width": 1346,
+        "height": 602
+      },
+      {
+        "src": "/work/educa/desktop-3.webp",
+        "width": 1347,
+        "height": 602
+      },
+      {
+        "src": "/work/educa/desktop-4.webp",
+        "width": 1347,
+        "height": 604
+      },
+      {
+        "src": "/work/educa/desktop-5.webp",
+        "width": 1348,
+        "height": 601
+      },
+      {
+        "src": "/work/educa/desktop-6.webp",
+        "width": 1347,
+        "height": 603
+      },
+      {
+        "src": "/work/educa/desktop-7.webp",
+        "width": 1345,
+        "height": 600
+      },
+      {
+        "src": "/work/educa/desktop-8.webp",
+        "width": 1348,
+        "height": 603
+      },
+      {
+        "src": "/work/educa/desktop-9.webp",
+        "width": 1344,
+        "height": 597
+      },
+      {
+        "src": "/work/educa/desktop-10.webp",
+        "width": 1349,
+        "height": 603
+      },
+      {
+        "src": "/work/educa/desktop-11.webp",
+        "width": 1347,
+        "height": 578
+      },
+      {
+        "src": "/work/educa/desktop-12.webp",
+        "width": 1345,
+        "height": 604
+      },
+      {
+        "src": "/work/educa/desktop-13.webp",
+        "width": 1348,
+        "height": 602
+      },
+      {
+        "src": "/work/educa/desktop-14.webp",
+        "width": 1346,
+        "height": 601
+      },
+      {
+        "src": "/work/educa/desktop-15.webp",
+        "width": 1344,
+        "height": 581
+      },
+      {
+        "src": "/work/educa/desktop-16.webp",
+        "width": 1348,
+        "height": 601
+      },
+      {
+        "src": "/work/educa/desktop-17.webp",
+        "width": 1347,
+        "height": 601
+      },
+      {
+        "src": "/work/educa/desktop-18.webp",
+        "width": 1346,
+        "height": 601
+      },
+      {
+        "src": "/work/educa/desktop-19.webp",
+        "width": 1347,
+        "height": 602
+      },
+      {
+        "src": "/work/educa/desktop-20.webp",
+        "width": 1348,
+        "height": 597
+      },
+      {
+        "src": "/work/educa/desktop-21.webp",
+        "width": 1346,
+        "height": 603
+      },
+      {
+        "src": "/work/educa/desktop-22.webp",
+        "width": 1343,
+        "height": 601
+      },
+      {
+        "src": "/work/educa/desktop-23.webp",
+        "width": 1332,
+        "height": 596
+      },
+      {
+        "src": "/work/educa/desktop-24.webp",
+        "width": 1333,
+        "height": 604
+      },
+      {
+        "src": "/work/educa/desktop-25.webp",
+        "width": 1319,
+        "height": 601
+      }
+    ]
+  },
+  {
+    "id": "shoply",
+    "name": [
+      "Shoply",
+      "Shoply"
+    ],
+    "description": [
+      "Shoply is a full-featured e-commerce platform designed to address challenges in product discovery, complex checkout processes, and fragmented order and payment management. To overcome these challenges, a unified platform was developed with a modern, responsive interface that integrates advanced search and filtering, personalized recommendations, wishlists, online payments, and automated invoice generation. This solution streamlined the customer journey, improved product discovery, reduced manual operations, and enhanced store management efficiency while providing a scalable foundation for future growth.",
+      "???? ???????? ???????? ???????? ???????."
+    ],
+    "link": "/work/shoply/cover.webp",
+    "type": "web",
+    "technologies": [
+      "Python",
+      "Django",
+      "SQLite",
+      "Redis",
+      "Celery",
+      "RabbitMQ",
+      "Stripe",
+      "Docker"
+    ],
+    "completedOn": null,
+    "images": [
+      {
+        "src": "/work/shoply/cover.webp",
+        "width": 1672,
+        "height": 941
+      },
+      {
+        "src": "/work/shoply/desktop-1.webp",
+        "width": 1346,
+        "height": 603
+      },
+      {
+        "src": "/work/shoply/desktop-2.webp",
+        "width": 1349,
+        "height": 582
+      },
+      {
+        "src": "/work/shoply/desktop-3.webp",
+        "width": 1347,
+        "height": 601
+      },
+      {
+        "src": "/work/shoply/desktop-4.webp",
+        "width": 1346,
+        "height": 602
+      },
+      {
+        "src": "/work/shoply/desktop-5.webp",
+        "width": 1347,
+        "height": 603
+      },
+      {
+        "src": "/work/shoply/desktop-6.webp",
+        "width": 1345,
+        "height": 581
+      },
+      {
+        "src": "/work/shoply/desktop-7.webp",
+        "width": 1347,
+        "height": 600
+      },
+      {
+        "src": "/work/shoply/desktop-8.webp",
+        "width": 1347,
+        "height": 602
+      },
+      {
+        "src": "/work/shoply/desktop-9.webp",
+        "width": 1348,
+        "height": 600
+      },
+      {
+        "src": "/work/shoply/desktop-12.webp",
+        "width": 1366,
+        "height": 602
+      },
+      {
+        "src": "/work/shoply/desktop-13.webp",
+        "width": 1349,
+        "height": 602
+      },
+      {
+        "src": "/work/shoply/desktop-14.webp",
+        "width": 1366,
+        "height": 604
+      },
+      {
+        "src": "/work/shoply/desktop-15.webp",
+        "width": 1348,
+        "height": 601
+      },
+      {
+        "src": "/work/shoply/desktop-16.webp",
+        "width": 1347,
+        "height": 602
+      }
+    ]
+  },
+  {
+    "id": "qayd",
+    "name": [
+      "Qayd",
+      "Qayd"
+    ],
+    "description": [
+      "Store owners faced challenges with manual invoicing, including time-consuming processes, recurring errors, difficulties tracking payments, and generating large volumes of invoices. To address these challenges, I developed a centralized platform that supports multi-store and product management, Excel data imports, customizable invoice templates aligned with each store’s brand identity, and individual or bulk PDF generation through background processing. I also designed an interactive dashboard to monitor financial metrics and payment statuses. The solution streamlined invoicing workflows, reduced manual effort and the risk of human errors, and improved operational efficiency and financial visibility.",
+      "A multi-store invoicing platform with Excel imports, branded PDF invoices, background batch exports and a dashboard for tracking payments."
+    ],
+    "type": "web",
+    "link": "",
+    "completedOn": null,
+    "technologies": [
+      "Python",
+      "Django",
+      "PostgreSQL",
+      "Celery",
+      "RabbitMQ",
+      "Pandas",
+      "Docker"
+    ],
+    "images": [
+      {
+        "src": "/work/qayd/cover.webp",
+        "width": 1672,
+        "height": 941
+      },
+      {
+        "src": "/work/qayd/desktop-1.webp",
+        "width": 1348,
+        "height": 603
+      },
+      {
+        "src": "/work/qayd/desktop-2.webp",
+        "width": 1347,
+        "height": 602
+      },
+      {
+        "src": "/work/qayd/desktop-3.webp",
+        "width": 1349,
+        "height": 600
+      },
+      {
+        "src": "/work/qayd/desktop-4.webp",
+        "width": 1348,
+        "height": 601
+      },
+      {
+        "src": "/work/qayd/desktop-5.webp",
+        "width": 1348,
+        "height": 603
+      },
+      {
+        "src": "/work/qayd/desktop-6.webp",
+        "width": 1348,
+        "height": 600
+      },
+      {
+        "src": "/work/qayd/desktop-7.webp",
+        "width": 1348,
+        "height": 601
+      },
+      {
+        "src": "/work/qayd/desktop-8.webp",
+        "width": 1347,
+        "height": 601
+      },
+      {
+        "src": "/work/qayd/desktop-9.webp",
+        "width": 1366,
+        "height": 603
+      },
+      {
+        "src": "/work/qayd/desktop-10.webp",
+        "width": 1345,
+        "height": 602
+      },
+      {
+        "src": "/work/qayd/desktop-11.webp",
+        "width": 1347,
+        "height": 601
+      },
+      {
+        "src": "/work/qayd/desktop-12.webp",
+        "width": 1349,
+        "height": 603
+      }
+    ]
+  },
+  {
+    "id": "industrial-city",
+    "name": [
+      "Industrial City",
+      "Industrial City"
+    ],
+    "description": [
+      "An Arabic automotive website presenting car maintenance, vehicle detailing and spare parts through dedicated service pages.",
+      "An Arabic automotive website presenting car maintenance, vehicle detailing and spare parts through dedicated service pages."
+    ],
+    "type": "web",
+    "link": "",
+    "completedOn": null,
+    "technologies": [],
+    "images": [
+      {
+        "src": "/work/industrial-city/0.webp",
+        "width": 1536,
+        "height": 1024
+      },
+      {
+        "src": "/work/industrial-city/desktop-1.webp",
+        "width": 1345,
+        "height": 601
+      },
+      {
+        "src": "/work/industrial-city/desktop-2.webp",
+        "width": 1346,
+        "height": 601
+      },
+      {
+        "src": "/work/industrial-city/desktop-3.webp",
+        "width": 1348,
+        "height": 602
+      },
+      {
+        "src": "/work/industrial-city/desktop-4.webp",
+        "width": 1345,
+        "height": 601
+      },
+      {
+        "src": "/work/industrial-city/desktop-5.webp",
+        "width": 1345,
+        "height": 603
+      },
+      {
+        "src": "/work/industrial-city/desktop-6.webp",
+        "width": 1346,
+        "height": 602
+      },
+      {
+        "src": "/work/industrial-city/desktop-7.webp",
+        "width": 1344,
+        "height": 601
+      },
+      {
+        "src": "/work/industrial-city/desktop-8.webp",
+        "width": 1346,
+        "height": 599
+      },
+      {
+        "src": "/work/industrial-city/desktop-9.webp",
+        "width": 1343,
+        "height": 600
+      },
+      {
+        "src": "/work/industrial-city/desktop-10.webp",
+        "width": 1347,
+        "height": 602
+      },
+      {
+        "src": "/work/industrial-city/desktop-11.webp",
+        "width": 1346,
+        "height": 603
+      },
+      {
+        "src": "/work/industrial-city/desktop-12.webp",
+        "width": 1349,
+        "height": 602
+      },
+      {
+        "src": "/work/industrial-city/desktop-13.webp",
+        "width": 1349,
+        "height": 602
+      },
+      {
+        "src": "/work/industrial-city/desktop-14.webp",
+        "width": 1347,
+        "height": 601
+      },
+      {
+        "src": "/work/industrial-city/desktop-15.webp",
+        "width": 1347,
+        "height": 601
+      },
+      {
+        "src": "/work/industrial-city/desktop-16.webp",
+        "width": 1346,
+        "height": 601
+      },
+      {
+        "src": "/work/industrial-city/desktop-17.webp",
+        "width": 1347,
+        "height": 601
+      },
+      {
+        "src": "/work/industrial-city/desktop-18.webp",
+        "width": 1348,
+        "height": 601
+      },
+      {
+        "src": "/work/industrial-city/desktop-19.webp",
+        "width": 1347,
+        "height": 602
+      },
+      {
+        "src": "/work/industrial-city/desktop-20.webp",
+        "width": 1347,
+        "height": 602
+      },
+      {
+        "src": "/work/industrial-city/desktop-21.webp",
+        "width": 1330,
+        "height": 591
+      },
+      {
+        "src": "/work/industrial-city/desktop-22.webp",
+        "width": 1349,
+        "height": 602
+      },
+      {
+        "src": "/work/industrial-city/desktop-23.webp",
+        "width": 1347,
+        "height": 604
+      },
+      {
+        "src": "/work/industrial-city/desktop-24.webp",
+        "width": 1348,
+        "height": 601
+      },
+      {
+        "src": "/work/industrial-city/desktop-25.webp",
+        "width": 1346,
+        "height": 601
+      },
+      {
+        "src": "/work/industrial-city/desktop-26.webp",
+        "width": 1347,
+        "height": 604
+      },
+      {
+        "src": "/work/industrial-city/desktop-27.webp",
+        "width": 1347,
+        "height": 600
+      },
+      {
+        "src": "/work/industrial-city/desktop-28.webp",
+        "width": 1344,
+        "height": 599
+      },
+      {
+        "src": "/work/industrial-city/desktop-29.webp",
+        "width": 1347,
+        "height": 601
+      },
+      {
+        "src": "/work/industrial-city/desktop-30.webp",
+        "width": 1347,
+        "height": 602
+      }
+    ]
+  },
+  {
+    "id": "orbit",
+    "name": [
+      "Orbit Digital Wallet",
+      "Orbit Digital Wallet"
+    ],
+    "description": [
+      "Orbit is a digital wallet platform designed to simplify digital asset management and cryptocurrency transfers through a modern, intuitive user experience. The project addresses common challenges faced by digital wallet users, including complex interfaces, fragmented financial information, and difficulties in tracking and managing transactions.\n\nThe platform features a centralized dashboard with a distinctive visual identity that brings balances, digital assets, and transaction history together in one place. Its design emphasizes intuitive navigation, streamlined transfer workflows, and interactive charts that help users understand their wallet activity.\n\nThe result is a smoother and more accessible experience that enables users to manage their digital assets efficiently, monitor transactions with ease, and review transfer details before confirmation to minimize potential errors, all within a responsive interface that adapts to different devices.",
+      "A digital wallet that brings balances, transaction history and asset transfers together. Users can review transfer details before confirming a transaction."
+    ],
+    "type": "web",
+    "link": "",
+    "completedOn": null,
+    "technologies": [
+      "React",
+      "Redux",
+      "Django REST Framework",
+      "Solana Devnet",
+      "Portal SDK"
+    ],
+    "images": [
+      {
+        "src": "/work/orbit/cover.webp",
+        "width": 1672,
+        "height": 941
+      },
+      {
+        "src": "/work/orbit/desktop-1.webp",
+        "width": 1366,
+        "height": 716
+      },
+      {
+        "src": "/work/orbit/desktop-2.webp",
+        "width": 1366,
+        "height": 716
+      },
+      {
+        "src": "/work/orbit/desktop-3.webp",
+        "width": 1366,
+        "height": 1030
+      },
+      {
+        "src": "/work/orbit/4.webp",
+        "width": 1366,
+        "height": 607
+      },
+      {
+        "src": "/work/orbit/5.webp",
+        "width": 1366,
+        "height": 607
+      },
+      {
+        "src": "/work/orbit/desktop-6.webp",
+        "width": 1366,
+        "height": 607
+      },
+      {
+        "src": "/work/orbit/desktop-7.webp",
+        "width": 1366,
+        "height": 607
+      },
+      {
+        "src": "/work/orbit/desktop-8.webp",
+        "width": 1366,
+        "height": 607
+      }
+    ]
+  }
+]

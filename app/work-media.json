@@ -1,0 +1,946 @@
+{
+  "bookmarks": [
+    {
+      "src": "/work/bookmarks/cover.webp",
+      "width": 1500,
+      "height": 844
+    },
+    {
+      "src": "/work/bookmarks/desktop-1.webp",
+      "width": 1344,
+      "height": 594
+    },
+    {
+      "src": "/work/bookmarks/desktop-2.webp",
+      "width": 1345,
+      "height": 597
+    },
+    {
+      "src": "/work/bookmarks/desktop-3.webp",
+      "width": 1346,
+      "height": 600
+    },
+    {
+      "src": "/work/bookmarks/desktop-4.webp",
+      "width": 1344,
+      "height": 601
+    },
+    {
+      "src": "/work/bookmarks/desktop-5.webp",
+      "width": 1346,
+      "height": 602
+    },
+    {
+      "src": "/work/bookmarks/desktop-6.webp",
+      "width": 1341,
+      "height": 603
+    },
+    {
+      "src": "/work/bookmarks/desktop-7.webp",
+      "width": 1366,
+      "height": 601
+    },
+    {
+      "src": "/work/bookmarks/desktop-8.webp",
+      "width": 1366,
+      "height": 601
+    },
+    {
+      "src": "/work/bookmarks/desktop-9.webp",
+      "width": 1342,
+      "height": 598
+    },
+    {
+      "src": "/work/bookmarks/desktop-10.webp",
+      "width": 1343,
+      "height": 600
+    },
+    {
+      "src": "/work/bookmarks/desktop-11.webp",
+      "width": 1346,
+      "height": 598
+    },
+    {
+      "src": "/work/bookmarks/desktop-13.webp",
+      "width": 1366,
+      "height": 601
+    },
+    {
+      "src": "/work/bookmarks/desktop-14.webp",
+      "width": 1349,
+      "height": 603
+    },
+    {
+      "src": "/work/bookmarks/desktop-15.webp",
+      "width": 1347,
+      "height": 600
+    },
+    {
+      "src": "/work/bookmarks/desktop-16.webp",
+      "width": 1348,
+      "height": 600
+    },
+    {
+      "src": "/work/bookmarks/desktop-17.webp",
+      "width": 1345,
+      "height": 602
+    }
+  ],
+  "folio": [
+    {
+      "src": "/work/folio/cover.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "src": "/work/folio/desktop-1.webp",
+      "width": 1349,
+      "height": 604
+    },
+    {
+      "src": "/work/folio/desktop-2.webp",
+      "width": 1346,
+      "height": 604
+    },
+    {
+      "src": "/work/folio/desktop-3.webp",
+      "width": 1346,
+      "height": 603
+    },
+    {
+      "src": "/work/folio/desktop-4.webp",
+      "width": 1345,
+      "height": 601
+    },
+    {
+      "src": "/work/folio/desktop-5.webp",
+      "width": 1346,
+      "height": 603
+    },
+    {
+      "src": "/work/folio/desktop-6.webp",
+      "width": 1366,
+      "height": 602
+    },
+    {
+      "src": "/work/folio/desktop-7.webp",
+      "width": 1348,
+      "height": 602
+    },
+    {
+      "src": "/work/folio/desktop-8.webp",
+      "width": 1347,
+      "height": 600
+    },
+    {
+      "src": "/work/folio/desktop-9.webp",
+      "width": 1345,
+      "height": 600
+    },
+    {
+      "src": "/work/folio/desktop-10.webp",
+      "width": 1345,
+      "height": 603
+    },
+    {
+      "src": "/work/folio/desktop-11.webp",
+      "width": 1344,
+      "height": 601
+    },
+    {
+      "src": "/work/folio/desktop-12.webp",
+      "width": 1342,
+      "height": 602
+    },
+    {
+      "src": "/work/folio/desktop-13.webp",
+      "width": 1348,
+      "height": 602
+    },
+    {
+      "src": "/work/folio/desktop-16.webp",
+      "width": 1345,
+      "height": 601
+    }
+  ],
+  "next-dashboard": [
+    {
+      "src": "/work/next-dashboard/cover.webp",
+      "width": 1500,
+      "height": 844
+    },
+    {
+      "src": "/work/next-dashboard/desktop-1.webp",
+      "width": 1365,
+      "height": 605
+    },
+    {
+      "src": "/work/next-dashboard/desktop-2.webp",
+      "width": 1342,
+      "height": 600
+    },
+    {
+      "src": "/work/next-dashboard/desktop-3.webp",
+      "width": 1345,
+      "height": 602
+    },
+    {
+      "src": "/work/next-dashboard/desktop-4.webp",
+      "width": 1359,
+      "height": 601
+    },
+    {
+      "src": "/work/next-dashboard/desktop-5.webp",
+      "width": 1349,
+      "height": 603
+    }
+  ],
+  "pixel-positions": [
+    {
+      "src": "/work/pixel-positions/cover.webp",
+      "width": 1500,
+      "height": 844
+    },
+    {
+      "src": "/work/pixel-positions/desktop-1.webp",
+      "width": 1349,
+      "height": 605
+    },
+    {
+      "src": "/work/pixel-positions/desktop-2.webp",
+      "width": 1344,
+      "height": 602
+    },
+    {
+      "src": "/work/pixel-positions/desktop-3.webp",
+      "width": 1345,
+      "height": 603
+    },
+    {
+      "src": "/work/pixel-positions/desktop-4.webp",
+      "width": 1366,
+      "height": 600
+    }
+  ],
+  "studybuddy": [
+    {
+      "src": "/work/studybuddy/cover.webp",
+      "width": 1500,
+      "height": 844
+    },
+    {
+      "src": "/work/studybuddy/desktop-1.webp",
+      "width": 1349,
+      "height": 603
+    },
+    {
+      "src": "/work/studybuddy/desktop-2.webp",
+      "width": 1366,
+      "height": 604
+    },
+    {
+      "src": "/work/studybuddy/desktop-3.webp",
+      "width": 1345,
+      "height": 603
+    },
+    {
+      "src": "/work/studybuddy/desktop-4.webp",
+      "width": 1346,
+      "height": 601
+    },
+    {
+      "src": "/work/studybuddy/desktop-5.webp",
+      "width": 1347,
+      "height": 601
+    },
+    {
+      "src": "/work/studybuddy/desktop-6.webp",
+      "width": 1344,
+      "height": 602
+    },
+    {
+      "src": "/work/studybuddy/desktop-7.webp",
+      "width": 1345,
+      "height": 602
+    },
+    {
+      "src": "/work/studybuddy/desktop-8.webp",
+      "width": 1366,
+      "height": 602
+    },
+    {
+      "src": "/work/studybuddy/desktop-9.webp",
+      "width": 1366,
+      "height": 602
+    },
+    {
+      "src": "/work/studybuddy/desktop-10.webp",
+      "width": 1347,
+      "height": 602
+    },
+    {
+      "src": "/work/studybuddy/desktop-11.webp",
+      "width": 1366,
+      "height": 604
+    }
+  ],
+  "orphan-funds": [
+    {
+      "src": "/work/orphan-funds/cover.webp",
+      "width": 1500,
+      "height": 844
+    },
+    {
+      "src": "/work/orphan-funds/desktop-1.webp",
+      "width": 799,
+      "height": 626
+    },
+    {
+      "src": "/work/orphan-funds/desktop-2.webp",
+      "width": 1331,
+      "height": 717
+    },
+    {
+      "src": "/work/orphan-funds/desktop-3.webp",
+      "width": 1332,
+      "height": 718
+    },
+    {
+      "src": "/work/orphan-funds/desktop-4.webp",
+      "width": 1334,
+      "height": 717
+    },
+    {
+      "src": "/work/orphan-funds/desktop-5.webp",
+      "width": 1333,
+      "height": 718
+    },
+    {
+      "src": "/work/orphan-funds/desktop-6.webp",
+      "width": 1333,
+      "height": 720
+    },
+    {
+      "src": "/work/orphan-funds/desktop-7.webp",
+      "width": 1333,
+      "height": 717
+    },
+    {
+      "src": "/work/orphan-funds/desktop-8.webp",
+      "width": 1332,
+      "height": 713
+    },
+    {
+      "src": "/work/orphan-funds/desktop-9.webp",
+      "width": 1332,
+      "height": 717
+    },
+    {
+      "src": "/work/orphan-funds/desktop-10.webp",
+      "width": 1333,
+      "height": 711
+    },
+    {
+      "src": "/work/orphan-funds/desktop-11.webp",
+      "width": 1332,
+      "height": 713
+    },
+    {
+      "src": "/work/orphan-funds/desktop-12.webp",
+      "width": 1331,
+      "height": 710
+    },
+    {
+      "src": "/work/orphan-funds/desktop-13.webp",
+      "width": 1331,
+      "height": 709
+    },
+    {
+      "src": "/work/orphan-funds/desktop-14.webp",
+      "width": 1330,
+      "height": 711
+    },
+    {
+      "src": "/work/orphan-funds/desktop-15.webp",
+      "width": 1332,
+      "height": 723
+    },
+    {
+      "src": "/work/orphan-funds/desktop-16.webp",
+      "width": 1332,
+      "height": 709
+    },
+    {
+      "src": "/work/orphan-funds/desktop-17.webp",
+      "width": 1332,
+      "height": 695
+    },
+    {
+      "src": "/work/orphan-funds/desktop-18.webp",
+      "width": 1328,
+      "height": 703
+    },
+    {
+      "src": "/work/orphan-funds/desktop-19.webp",
+      "width": 1335,
+      "height": 688
+    },
+    {
+      "src": "/work/orphan-funds/desktop-20.webp",
+      "width": 1328,
+      "height": 684
+    },
+    {
+      "src": "/work/orphan-funds/desktop-21.webp",
+      "width": 1330,
+      "height": 687
+    },
+    {
+      "src": "/work/orphan-funds/desktop-22.webp",
+      "width": 1333,
+      "height": 694
+    },
+    {
+      "src": "/work/orphan-funds/desktop-23.webp",
+      "width": 1331,
+      "height": 682
+    },
+    {
+      "src": "/work/orphan-funds/desktop-24.webp",
+      "width": 1330,
+      "height": 680
+    }
+  ],
+  "mealsrater": [
+    {
+      "src": "/work/mealsrater/cover.webp",
+      "width": 1500,
+      "height": 844
+    }
+  ],
+  "social-api": [
+    {
+      "src": "/work/social-api/cover.webp",
+      "width": 1500,
+      "height": 844
+    }
+  ],
+  "blog-api": [
+    {
+      "src": "/work/blog-api/cover.webp",
+      "width": 1500,
+      "height": 844
+    }
+  ],
+  "akhbari": [
+    {
+      "src": "/work/akhbari/desktop-1.webp",
+      "width": 1348,
+      "height": 607
+    },
+    {
+      "src": "/work/akhbari/desktop-2.webp",
+      "width": 1347,
+      "height": 606
+    },
+    {
+      "src": "/work/akhbari/desktop-3.webp",
+      "width": 1349,
+      "height": 606
+    },
+    {
+      "src": "/work/akhbari/desktop-4.webp",
+      "width": 1348,
+      "height": 605
+    },
+    {
+      "src": "/work/akhbari/desktop-5.webp",
+      "width": 1348,
+      "height": 604
+    },
+    {
+      "src": "/work/akhbari/desktop-6.webp",
+      "width": 1347,
+      "height": 604
+    },
+    {
+      "src": "/work/akhbari/desktop-7.webp",
+      "width": 1348,
+      "height": 604
+    },
+    {
+      "src": "/work/akhbari/desktop-8.webp",
+      "width": 1345,
+      "height": 604
+    },
+    {
+      "src": "/work/akhbari/desktop-9.webp",
+      "width": 1351,
+      "height": 605
+    },
+    {
+      "src": "/work/akhbari/desktop-10.webp",
+      "width": 1346,
+      "height": 604
+    },
+    {
+      "src": "/work/akhbari/desktop-11.webp",
+      "width": 1345,
+      "height": 603
+    },
+    {
+      "src": "/work/akhbari/desktop-12.webp",
+      "width": 1343,
+      "height": 602
+    },
+    {
+      "src": "/work/akhbari/desktop-13.webp",
+      "width": 1347,
+      "height": 603
+    },
+    {
+      "src": "/work/akhbari/desktop-14.webp",
+      "width": 1347,
+      "height": 603
+    }
+  ],
+  "leon": [
+    {
+      "src": "/work/leon/cover.webp",
+      "width": 1500,
+      "height": 844
+    },
+    {
+      "src": "/work/leon/desktop-1.webp",
+      "width": 1347,
+      "height": 604
+    },
+    {
+      "src": "/work/leon/desktop-2.webp",
+      "width": 1349,
+      "height": 603
+    },
+    {
+      "src": "/work/leon/desktop-3.webp",
+      "width": 1347,
+      "height": 604
+    },
+    {
+      "src": "/work/leon/desktop-4.webp",
+      "width": 1348,
+      "height": 602
+    },
+    {
+      "src": "/work/leon/desktop-5.webp",
+      "width": 1348,
+      "height": 602
+    },
+    {
+      "src": "/work/leon/desktop-6.webp",
+      "width": 1348,
+      "height": 599
+    }
+  ],
+  "kasper": [
+    {
+      "src": "/work/kasper/cover.webp",
+      "width": 1500,
+      "height": 845
+    },
+    {
+      "src": "/work/kasper/desktop-1.webp",
+      "width": 1348,
+      "height": 600
+    },
+    {
+      "src": "/work/kasper/desktop-2.webp",
+      "width": 1346,
+      "height": 597
+    },
+    {
+      "src": "/work/kasper/desktop-3.webp",
+      "width": 1346,
+      "height": 587
+    },
+    {
+      "src": "/work/kasper/desktop-4.webp",
+      "width": 1347,
+      "height": 602
+    },
+    {
+      "src": "/work/kasper/desktop-5.webp",
+      "width": 1346,
+      "height": 600
+    },
+    {
+      "src": "/work/kasper/desktop-6.webp",
+      "width": 1346,
+      "height": 600
+    },
+    {
+      "src": "/work/kasper/desktop-7.webp",
+      "width": 1347,
+      "height": 598
+    },
+    {
+      "src": "/work/kasper/desktop-8.webp",
+      "width": 1348,
+      "height": 601
+    },
+    {
+      "src": "/work/kasper/desktop-9.webp",
+      "width": 1348,
+      "height": 599
+    },
+    {
+      "src": "/work/kasper/desktop-10.webp",
+      "width": 1343,
+      "height": 600
+    },
+    {
+      "src": "/work/kasper/desktop-11.webp",
+      "width": 1349,
+      "height": 599
+    },
+    {
+      "src": "/work/kasper/desktop-12.webp",
+      "width": 1345,
+      "height": 600
+    },
+    {
+      "src": "/work/kasper/desktop-13.webp",
+      "width": 1350,
+      "height": 604
+    },
+    {
+      "src": "/work/kasper/desktop-14.webp",
+      "width": 1348,
+      "height": 601
+    }
+  ],
+  "elzero": [
+    {
+      "src": "/work/elzero/cover.webp",
+      "width": 1500,
+      "height": 845
+    },
+    {
+      "src": "/work/elzero/desktop-1.webp",
+      "width": 1347,
+      "height": 601
+    },
+    {
+      "src": "/work/elzero/desktop-2.webp",
+      "width": 1348,
+      "height": 601
+    },
+    {
+      "src": "/work/elzero/desktop-3.webp",
+      "width": 1346,
+      "height": 602
+    },
+    {
+      "src": "/work/elzero/desktop-4.webp",
+      "width": 1349,
+      "height": 603
+    },
+    {
+      "src": "/work/elzero/desktop-5.webp",
+      "width": 1347,
+      "height": 603
+    },
+    {
+      "src": "/work/elzero/desktop-6.webp",
+      "width": 1346,
+      "height": 602
+    },
+    {
+      "src": "/work/elzero/desktop-7.webp",
+      "width": 1348,
+      "height": 602
+    },
+    {
+      "src": "/work/elzero/desktop-8.webp",
+      "width": 1349,
+      "height": 603
+    },
+    {
+      "src": "/work/elzero/desktop-9.webp",
+      "width": 1346,
+      "height": 602
+    },
+    {
+      "src": "/work/elzero/desktop-10.webp",
+      "width": 1344,
+      "height": 603
+    },
+    {
+      "src": "/work/elzero/desktop-11.webp",
+      "width": 1347,
+      "height": 601
+    },
+    {
+      "src": "/work/elzero/desktop-12.webp",
+      "width": 1348,
+      "height": 601
+    },
+    {
+      "src": "/work/elzero/desktop-13.webp",
+      "width": 1346,
+      "height": 603
+    },
+    {
+      "src": "/work/elzero/desktop-14.webp",
+      "width": 1347,
+      "height": 602
+    },
+    {
+      "src": "/work/elzero/desktop-15.webp",
+      "width": 1347,
+      "height": 604
+    },
+    {
+      "src": "/work/elzero/desktop-16.webp",
+      "width": 1347,
+      "height": 600
+    },
+    {
+      "src": "/work/elzero/desktop-17.webp",
+      "width": 1347,
+      "height": 600
+    },
+    {
+      "src": "/work/elzero/desktop-18.webp",
+      "width": 1345,
+      "height": 603
+    },
+    {
+      "src": "/work/elzero/desktop-19.webp",
+      "width": 1346,
+      "height": 600
+    },
+    {
+      "src": "/work/elzero/desktop-20.webp",
+      "width": 1345,
+      "height": 602
+    },
+    {
+      "src": "/work/elzero/desktop-21.webp",
+      "width": 1345,
+      "height": 602
+    },
+    {
+      "src": "/work/elzero/desktop-22.webp",
+      "width": 1348,
+      "height": 600
+    },
+    {
+      "src": "/work/elzero/desktop-23.webp",
+      "width": 1347,
+      "height": 601
+    }
+  ],
+  "dashboard": [
+    {
+      "src": "/work/dashboard/cover.webp",
+      "width": 1500,
+      "height": 844
+    },
+    {
+      "src": "/work/dashboard/desktop-1.webp",
+      "width": 1366,
+      "height": 601
+    },
+    {
+      "src": "/work/dashboard/desktop-2.webp",
+      "width": 1366,
+      "height": 602
+    },
+    {
+      "src": "/work/dashboard/desktop-3.webp",
+      "width": 1366,
+      "height": 604
+    },
+    {
+      "src": "/work/dashboard/desktop-4.webp",
+      "width": 1366,
+      "height": 604
+    },
+    {
+      "src": "/work/dashboard/desktop-5.webp",
+      "width": 1366,
+      "height": 603
+    },
+    {
+      "src": "/work/dashboard/desktop-6.webp",
+      "width": 1366,
+      "height": 604
+    },
+    {
+      "src": "/work/dashboard/desktop-7.webp",
+      "width": 1366,
+      "height": 602
+    },
+    {
+      "src": "/work/dashboard/desktop-8.webp",
+      "width": 1366,
+      "height": 603
+    },
+    {
+      "src": "/work/dashboard/desktop-9.webp",
+      "width": 1366,
+      "height": 602
+    },
+    {
+      "src": "/work/dashboard/desktop-10.webp",
+      "width": 1366,
+      "height": 604
+    },
+    {
+      "src": "/work/dashboard/desktop-11.webp",
+      "width": 1366,
+      "height": 603
+    },
+    {
+      "src": "/work/dashboard/desktop-12.webp",
+      "width": 1366,
+      "height": 604
+    },
+    {
+      "src": "/work/dashboard/desktop-13.webp",
+      "width": 1366,
+      "height": 600
+    },
+    {
+      "src": "/work/dashboard/desktop-14.webp",
+      "width": 1366,
+      "height": 601
+    },
+    {
+      "src": "/work/dashboard/desktop-15.webp",
+      "width": 1366,
+      "height": 603
+    },
+    {
+      "src": "/work/dashboard/desktop-16.webp",
+      "width": 1366,
+      "height": 602
+    },
+    {
+      "src": "/work/dashboard/desktop-17.webp",
+      "width": 1366,
+      "height": 602
+    }
+  ],
+  "CMS": [
+    {
+      "src": "/work/cms/CMS1.webp",
+      "width": 1300,
+      "height": 583
+    },
+    {
+      "src": "/work/cms/CMS2.webp",
+      "width": 1300,
+      "height": 581
+    },
+    {
+      "src": "/work/cms/CMS3.webp",
+      "width": 1300,
+      "height": 585
+    },
+    {
+      "src": "/work/cms/CMS4.webp",
+      "width": 1300,
+      "height": 581
+    },
+    {
+      "src": "/work/cms/CMS5.webp",
+      "width": 1300,
+      "height": 575
+    },
+    {
+      "src": "/work/cms/CMS6.webp",
+      "width": 1300,
+      "height": 580
+    },
+    {
+      "src": "/work/cms/CMS7.webp",
+      "width": 1300,
+      "height": 581
+    },
+    {
+      "src": "/work/cms/CMS8.webp",
+      "width": 1300,
+      "height": 574
+    },
+    {
+      "src": "/work/cms/CMS9.webp",
+      "width": 1300,
+      "height": 584
+    },
+    {
+      "src": "/work/cms/CMS10.webp",
+      "width": 1300,
+      "height": 581
+    }
+  ],
+  "hsoubgram": [
+    {
+      "src": "/work/hsoubgram/hsoubgram1.webp",
+      "width": 1300,
+      "height": 585
+    },
+    {
+      "src": "/work/hsoubgram/hsoubgram2.webp",
+      "width": 1300,
+      "height": 586
+    },
+    {
+      "src": "/work/hsoubgram/hsoubgram3.webp",
+      "width": 1300,
+      "height": 585
+    },
+    {
+      "src": "/work/hsoubgram/hsoubgram4.webp",
+      "width": 1300,
+      "height": 584
+    },
+    {
+      "src": "/work/hsoubgram/hsoubgram5.webp",
+      "width": 1300,
+      "height": 585
+    }
+  ],
+  "maps-rating": [
+    {
+      "src": "/work/maps-rating/maps-rating1.webp",
+      "width": 1300,
+      "height": 582
+    },
+    {
+      "src": "/work/maps-rating/maps-rating2.webp",
+      "width": 1300,
+      "height": 583
+    },
+    {
+      "src": "/work/maps-rating/maps-rating3.webp",
+      "width": 1300,
+      "height": 583
+    },
+    {
+      "src": "/work/maps-rating/maps-rating4.webp",
+      "width": 1300,
+      "height": 582
+    },
+    {
+      "src": "/work/maps-rating/maps-rating5.webp",
+      "width": 1300,
+      "height": 587
+    },
+    {
+      "src": "/work/maps-rating/maps-rating6.webp",
+      "width": 1300,
+      "height": 582
+    }
+  ]
+}
